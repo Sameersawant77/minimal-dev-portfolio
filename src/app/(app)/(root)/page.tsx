@@ -3,7 +3,6 @@ import type { ProfilePage as PageSchema, WithContext } from "schema-dts";
 import { About } from "@/features/portfolio/components/about";
 import { Blog } from "@/features/portfolio/components/blog";
 import { Experiences } from "@/features/portfolio/components/experiences";
-import { GitHubContributions } from "@/features/portfolio/components/github-contributions";
 import { Overview } from "@/features/portfolio/components/overview";
 import { ProfileCover } from "@/features/portfolio/components/profile-cover";
 import { ProfileHeader } from "@/features/portfolio/components/profile-header";
@@ -35,9 +34,6 @@ export default function Page() {
         <Separator />
 
         <About />
-        <Separator />
-
-        <GitHubContributions />
         <Separator />
 
         <TeckStack />
