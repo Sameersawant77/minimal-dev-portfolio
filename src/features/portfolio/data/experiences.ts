@@ -14,7 +14,6 @@ export const EXPERIENCES: Experience[] = [
         employmentType: "Full-time",
         icon: "code",
         location: "Mumbai, India",
-        locationType: "On-site",
         description: `- Architected a multi-threaded transaction processing system with idempotency and scalable asynchronous processing using Kafka, executors, and CompletableFutures.
 - Upgraded 10+ applications to the latest Java and Spring versions; migrated Hibernate from 5.6 to 6.6 aligned with modern JPA standards.
 - Designed and delivered the NETC system end-to-end, owning architecture, development, and deployment.

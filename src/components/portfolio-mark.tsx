@@ -1,8 +1,16 @@
+import { cn } from "@/lib/utils";
+
 /** Compact “SS” monogram for command menu / brand menu (readable at small sizes). */
-export function PortfolioMark(props: React.ComponentProps<"span">) {
+export function PortfolioMark({
+  className,
+  ...props
+}: React.ComponentProps<"span">) {
   return (
     <span
-      className="inline-flex font-mono font-semibold tracking-tighter text-current"
+      className={cn(
+        "inline-flex font-mono font-semibold tracking-tighter text-current",
+        className
+      )}
       aria-hidden
       {...props}
     >

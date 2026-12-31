@@ -11,7 +11,7 @@ export function ProfileHeader() {
     <div className="screen-line-after flex border-x border-edge">
       <div className="shrink-0 border-r border-edge">
         <div className="mx-0.5 my-[3px]">
-          <div className="relative size-32 overflow-hidden rounded-full bg-zinc-200 ring-1 ring-zinc-300 ring-offset-2 ring-offset-background select-none sm:size-40 dark:bg-zinc-800 dark:ring-zinc-600">
+          <div className="relative size-32 overflow-hidden rounded-full bg-zinc-200 ring-1 ring-zinc-300 ring-offset-2 ring-offset-background transition-[box-shadow] duration-200 select-none hover:ring-zinc-400 sm:size-40 dark:bg-zinc-800 dark:ring-zinc-600 dark:hover:ring-zinc-500">
             <Image
               src={USER.avatar}
               alt={`${USER.displayName}'s avatar`}
@@ -27,9 +27,11 @@ export function ProfileHeader() {
 
       <div className="flex flex-1 flex-col">
         <div className="flex grow items-end pb-1 pl-4">
-          <div className="line-clamp-1 font-mono text-xs text-muted-foreground select-none max-sm:hidden">
-            {"text-3xl "}
-            <span className="text-foreground">font-semibold</span>
+          <div
+            className="line-clamp-1 font-mono text-xs text-muted-foreground select-none max-sm:hidden"
+            aria-hidden
+          >
+            $ whoami
           </div>
         </div>
 

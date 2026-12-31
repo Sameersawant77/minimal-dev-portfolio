@@ -36,7 +36,7 @@ export function ProjectItem({
   return (
     <CollapsibleWithContext defaultOpen={project.isExpanded} asChild>
       <div className={className}>
-        <div className="group/project flex items-center hover:bg-accent2">
+        <div className="flex items-center transition-colors duration-200 hover:bg-accent2">
           {project.logo ? (
             <Image
               src={project.logo}
@@ -95,12 +95,12 @@ export function ProjectItem({
               <Tooltip>
                 <TooltipTrigger asChild>
                   <a
-                    className="relative flex size-6 shrink-0 items-center justify-center text-muted-foreground after:absolute after:-inset-2 hover:text-foreground"
+                    className="group/project-link relative flex size-6 shrink-0 items-center justify-center text-muted-foreground after:absolute after:-inset-2 hover:text-foreground focus-visible:text-foreground focus-visible:outline-none"
                     href={addQueryParams(project.link, UTM_PARAMS)}
                     target="_blank"
                     rel="noopener"
                   >
-                    <ArrowUpRightIcon className="pointer-events-none size-4 transition-transform group-hover/project:-translate-y-0.5 group-hover/project:translate-x-0.5" />
+                    <ArrowUpRightIcon className="pointer-events-none size-4 transition-transform motion-safe:group-hover/project-link:-translate-y-0.5 motion-safe:group-hover/project-link:translate-x-0.5 motion-safe:group-focus-visible/project-link:-translate-y-0.5 motion-safe:group-focus-visible/project-link:translate-x-0.5" />
                     <span className="sr-only">Open Project Link</span>
                   </a>
                 </TooltipTrigger>

@@ -14,7 +14,7 @@ import {
 import { PanelTitleCopy } from "./panel-title-copy";
 
 const TECH_ICON_CLASS =
-  "opacity-90 contrast-125 dark:opacity-100 dark:brightness-0 dark:invert dark:contrast-200";
+  "opacity-75 contrast-125 transition-opacity duration-200 group-hover/tech:opacity-100 dark:opacity-100 dark:brightness-0 dark:invert dark:contrast-200";
 
 const STACK_GROUPS: { title: string; categories: string[] }[] = [
   { title: "Languages", categories: ["Language"] },
@@ -33,8 +33,9 @@ function TechBadge({ tech }: { tech: TechStack }) {
       target="_blank"
       rel="noopener noreferrer"
       className={cn(
-        "inline-flex items-center gap-2 rounded-full border border-edge bg-background/80 py-1 pr-3 pl-1",
-        "text-sm font-medium transition-colors hover:bg-accent2"
+        "group/tech inline-flex items-center gap-2 rounded-full border border-edge bg-background/80 py-1 pr-3 pl-1",
+        "text-sm font-medium transition-[background-color,border-color] duration-200",
+        "hover:border-foreground/25 hover:bg-accent2 focus-visible:border-foreground/25 focus-visible:bg-accent2 focus-visible:outline-none"
       )}
     >
       <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-muted text-foreground ring-1 ring-edge dark:bg-zinc-800">
