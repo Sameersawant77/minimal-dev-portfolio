@@ -1,7 +1,7 @@
 import dynamic from "next/dynamic";
 
-import { ChanhDaiMark } from "@/components/chanhdai-mark";
-import { ChanhDaiWordmark } from "@/components/chanhdai-wordmark";
+import { PortfolioMark } from "@/components/portfolio-mark";
+import { USER } from "@/features/portfolio/data/user";
 
 import { Panel, PanelHeader, PanelTitle } from "./panel";
 
@@ -25,7 +25,7 @@ export function Brand() {
           </div>
 
           <div className="screen-line-after flex items-center justify-center pr-8 after:z-1">
-            <ChanhDaiMark className="h-8 w-auto sm:h-12" />
+            <PortfolioMark className="text-3xl sm:text-4xl" />
           </div>
 
           <div className="flex h-28 items-center justify-center border-r border-dashed border-edge bg-background">
@@ -35,7 +35,9 @@ export function Brand() {
           </div>
 
           <div className="screen-line-after flex items-center justify-center pr-8 after:z-1">
-            <ChanhDaiWordmark className="h-6 w-auto sm:h-10" />
+            <span className="text-xl font-semibold tracking-tight sm:text-2xl">
+              {USER.displayName}
+            </span>
           </div>
         </div>
       </BrandContextMenu>

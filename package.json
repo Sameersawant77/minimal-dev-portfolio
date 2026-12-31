@@ -1,24 +1,17 @@
 {
-  "name": "chanhdai.com",
+  "name": "minimal-dev-portfolio",
   "version": "0.1.0",
-  "description": "A minimal, pixel-perfect dev portfolio, component registry, and blog.",
-  "homepage": "https://chanhdai.com",
+  "description": "Sameer Sawant — developer portfolio (Next.js, Tailwind, shadcn/ui).",
+  "homepage": "https://sameer-sawant.netlify.app",
   "license": "MIT",
   "author": {
-    "name": "Nguyen Chanh Dai",
-    "email": "dai@chanhdai.com",
-    "url": "https://github.com/ncdai"
+    "name": "Sameer Sawant",
+    "email": "sameersawant7770@gmail.com",
+    "url": "https://github.com/Sameersawant77"
   },
-  "contributors": [
-    {
-      "name": "Nguyen Chanh Dai",
-      "email": "dai@chanhdai.com",
-      "url": "https://github.com/ncdai"
-    }
-  ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ncdai/chanhdai.com.git"
+    "url": "git+https://github.com/Sameersawant77/minimal-dev-portfolio.git"
   },
   "scripts": {
     "dev": "next dev -p 1408",

@@ -10,16 +10,7 @@ export function SiteFooter() {
         </p>
 
         <p className="px-4 text-center font-mono text-sm text-balance text-muted-foreground">
-          Portfolio of {USER.displayName}. Template by{" "}
-          <a
-            className="link"
-            href="https://github.com/ncdai/chanhdai.com"
-            target="_blank"
-            rel="noopener"
-          >
-            chanhdai.com
-          </a>
-          . Source on{" "}
+          Portfolio of {USER.displayName}. Source on{" "}
           <a
             className="link"
             href={SOURCE_CODE_GITHUB_URL}

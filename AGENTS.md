@@ -1,15 +1,14 @@
-# AI Agent Guidelines for chanhdai.com
+# AI Agent Guidelines for minimal-dev-portfolio
 
-This guide provides essential information for AI agents working with the chanhdai.com codebase - a Next.js dev portfolio, blog, and component registry website.
+This guide provides essential information for AI agents working with Sameer Sawant's portfolio codebase — a Next.js dev portfolio and blog site (forked from an open-source template).
 
 ## Project Overview
 
-**chanhdai.com** is a minimal, pixel-perfect dev portfolio, component registry, and blog built with modern web technologies. It serves as:
+**minimal-dev-portfolio** is a minimal dev portfolio built with modern web technologies. It serves as:
 
-- Personal portfolio for Nguyen Chanh Dai (@ncdai)
-- Component registry using shadcn/ui system
-- Blog with MDX content
-- Showcase for custom React components
+- Personal portfolio for Sameer Sawant (@Sameersawant77)
+- Public site: experience, projects, stack, GitHub graph, Medium-backed blog links
+- Internal component registry (shadcn/ui) — mostly hidden from the public nav; template legacy
 
 ### Key Features
 

@@ -15,8 +15,8 @@ export default function manifest(): MetadataRoute.Manifest {
         purpose: "any",
       },
       {
-        src: "/images/avatar.webp",
-        type: "image/webp",
+        src: "/images/avatar.jpg",
+        type: "image/jpeg",
         sizes: "400x400",
         purpose: "any",
       },

@@ -1,12 +1,10 @@
 # Development
 
-This guide provides instructions on how to set up and run the project locally.
+This guide covers local setup and optional registry workflows.
 
 ## Prerequisites
 
-Ensure you have the following installed:
-
-- [Node.js](https://nodejs.org/) (Latest LTS version recommended)
+- [Node.js](https://nodejs.org/) 22.x (see `package.json` engines)
 - [pnpm](https://pnpm.io/)
 - [Git](https://git-scm.com/)
 
@@ -15,68 +13,61 @@ Ensure you have the following installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ncdai/chanhdai.com.git minimal-dev-portfolio
+git clone https://github.com/Sameersawant77/minimal-dev-portfolio.git
 cd minimal-dev-portfolio
 ```
 
 ### 2. Install dependencies
 
 ```bash
-pnpm i
+pnpm install
 ```
 
-### 3. Configure Environment Variables
-
-Create a `.env.local` file based on `.env.example`:
+### 3. Environment variables
 
 ```bash
 cp .env.example .env.local
 ```
 
-Then, update the necessary environment variables inside `.env.local`.
+At minimum for local dev:
 
-### 4. Run the development server
+```bash
+APP_URL=http://localhost:1408
+```
+
+See `.env.example` for registry, GitHub API, PostHog, and DMCA options.
+
+### 4. Run the dev server
 
 ```bash
 pnpm dev
 ```
 
-The application should now be available at http://localhost:1408
+App runs at [http://localhost:1408](http://localhost:1408).
 
-## Building for Production
+## Production build
 
 ```bash
 pnpm build
-```
-
-After building, start the application with:
-
-```bash
 NODE_ENV=production pnpm start
 ```
 
-## Registry
+Or `pnpm preview` to build and serve on port 1408.
 
-This project utilizes **shadcn Registry**, which allows you to manage and distribute custom components, hooks, pages, and other files across multiple React projects. By hosting a registry, you can reuse UI components easily without manually copying code between projects.
+## Registry (optional)
 
-### Using Registry in other React projects
-
-If you're working on a different React project and want to reuse the custom components from this repository, visit [chanhdai.com/components](https://chanhdai.com/components) for installation instructions and component documentation.
-
-> Note: These components are compatible with [Tailwind CSS v4](https://tailwindcss.com/blog/tailwindcss-v4) and [React 19](https://react.dev/blog/2024/12/05/react-19).
-
-### Registry configuration
-
-Documentation: [shadcn Registry Docs](https://ui.shadcn.com/docs/registry)
-
-Source files:
-
-- `./src/registry`
-
-Before using the registry, run the following command to build and generate the registry JSON files:
+The repo still includes the upstream **shadcn registry** layout (`src/registry/`, `public/r/`). Components are not exposed on the public portfolio routes, but you can rebuild the registry if you extend it:
 
 ```bash
 pnpm registry:build
 ```
 
-When running the `npx shadcn add <registry-url>` command, the selected component will be automatically downloaded and integrated into your project.
+Docs: [shadcn Registry](https://ui.shadcn.com/docs/registry)
+
+> Components target Tailwind CSS v4 and React 19.
+
+## Tech stack icons
+
+```bash
+pnpm icons:tech-stack
+```

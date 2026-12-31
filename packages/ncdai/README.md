@@ -1,23 +1,11 @@
-# ncdai
+# ncdai (template CLI)
 
-A simple CLI wrapper for adding components from [chanhdai.com](https://chanhdai.com/components) component registry using [shadcn](https://ui.shadcn.com/docs/cli).
-
-## Usage
-
-### add
-
-Use the `add` command to add components to your project.
-
-The `add` command adds a component to your project and installs all required dependencies.
+CLI helper for installing components from a [shadcn](https://ui.shadcn.com/docs/cli) registry. This folder is legacy from the upstream portfolio template.
 
 ```bash
 npx ncdai add [component]
 ```
 
-## Documentation
+See the main [README](../../README.md) and [DEVELOPMENT.md](../../DEVELOPMENT.md) for this portfolio project.
 
-Visit https://ui.shadcn.com/docs/cli to view the documentation.
-
-## License
-
-Licensed under the [MIT license](https://github.com/ncdai/chanhdai.com/blob/main/LICENSE).
+Licensed under the [MIT license](../../LICENSE).

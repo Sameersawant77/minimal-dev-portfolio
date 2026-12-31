@@ -1,108 +1,85 @@
-# [chanhdai.com](https://chanhdai.com) &middot; [![GitHub License](https://img.shields.io/github/license/ncdai/chanhdai.com?label=License)](https://github.com/ncdai/chanhdai.com/blob/main/LICENSE) ![GitHub Repo Views](https://gitviews.com/repo/ncdai/chanhdai.com.svg?style=flat&label-color=%23555&color=%23f59e0b)
+# Sameer Sawant — Developer Portfolio
 
-A minimal, pixel-perfect dev portfolio, component registry, and blog to showcase my work as a Design Engineer.
+Personal portfolio site built with Next.js. It highlights work experience, projects, tech stack, and blog links (Medium).
 
-Check out the live site: [chanhdai.com](https://chanhdai.com)
+**Live site:** [sameer-sawant.netlify.app](https://sameer-sawant.netlify.app)  
+**Repository:** [github.com/Sameersawant77/minimal-dev-portfolio](https://github.com/Sameersawant77/minimal-dev-portfolio)
 
-[![screenshot-dark](https://assets.chanhdai.com/images/screenshot-desktop-dark.webp?v=4#gh-dark-mode-only)](https://github.com/ncdai/chanhdai.com#gh-dark-mode-only)
-[![screenshot-light](https://assets.chanhdai.com/images/screenshot-desktop-light.webp?v=4#gh-light-mode-only)](https://github.com/ncdai/chanhdai.com#gh-light-mode-only)
+## Stack
 
-## Overview
+- [Next.js 16](https://nextjs.org/) (App Router)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [shadcn/ui](https://ui.shadcn.com/)
+- TypeScript, pnpm
 
-### Stack
+## Features
 
-- Next.js 16
-- Tailwind CSS v4
-- shadcn/ui
+- Light / dark theme
+- Portfolio sections: overview, about, stack, experience, projects, GitHub activity
+- Medium articles as external blog posts (new tab)
+- SEO: metadata, sitemap, robots, JSON-LD
+- Optional PostHog analytics (with consent)
 
-### Featured
+## Local development
 
-- Clean & modern design
-- Light/Dark themes
-- vCard integration
-- SEO optimized ([JSON-LD schema](https://json-ld.org), sitemap, robots)
-- AI-ready with [/llms.txt](https://llmstxt.org)
-- Spam-protected email
-- Installable as PWA
-- Analytics with [PostHog](https://posthog.com) & consent management via [c15t](https://c15t.com)
+Requires Node.js 22+ and [pnpm](https://pnpm.io/).
 
-### Blog
+```bash
+git clone https://github.com/Sameersawant77/minimal-dev-portfolio.git
+cd minimal-dev-portfolio
+pnpm install
+cp .env.example .env.local
+```
 
-- Supports MDX & Markdown
-- Raw `.mdx` endpoints for AI readability
-- Syntax highlighting for clear code presentation
-- Dynamic OG images for rich link previews
-- RSS feed for easy content distribution
+Set `APP_URL=http://localhost:1408` in `.env.local`, then:
 
-### Registry
+```bash
+pnpm dev
+```
 
-Easily build and distribute reusable components, hooks, and pages using a custom registry powered by the [shadcn CLI](https://ui.shadcn.com/docs/cli).
+Open [http://localhost:1408](http://localhost:1408).
 
-Each entry is well-documented and includes:
+Other commands:
 
-- Live preview & code snippets
-- Beautiful, readable code blocks
-- One-click command blocks (pnpm, npm, yarn, bun)
+```bash
+pnpm build          # production build
+pnpm preview        # build + serve on :1408
+pnpm check-types    # TypeScript
+pnpm lint           # ESLint
+```
 
-### Analytics
+See [DEVELOPMENT.md](./DEVELOPMENT.md) for registry tooling and environment variables.
 
-User behavior tracking with [PostHog](https://posthog.com) to understand how visitors interact with the site:
+## Customize content
 
-- **Copy events** - Track code & command copies
-- **Engagement** - Monitor name pronunciation plays, command menu usage
-- **Search behavior** - Analyze search queries (debounced)
-- **User actions** - Navigation, theme changes, content interactions
+| Area | Path |
+|------|------|
+| Profile, jobs, contact | `src/features/portfolio/data/user.ts` |
+| Experience | `src/features/portfolio/data/experiences.ts` |
+| Projects | `src/features/portfolio/data/projects.ts` |
+| Tech stack | `src/features/portfolio/data/tech-stack.ts` |
+| Medium posts | `src/features/blog/data/medium-articles.ts` |
+| Site name, GitHub repo | `src/config/site.ts` |
+| Images | `public/images/` (banner, avatar, OG) |
 
-Built with privacy in mind:
+Encoded email and phone in `user.ts` use base64; replace with your values.
 
-- Consent management via [c15t](https://c15t.com)
-- Cookieless mode until consent
-- Production-only tracking
-- Type-safe event schema with Zod
+## Deploy
 
-## Development
+Works on [Vercel](https://vercel.com), [Netlify](https://www.netlify.com), or any Node host that runs `pnpm build` / `next start`.
 
-Please refer to the [Development Guide](./DEVELOPMENT.md) for more details.
+Set **`APP_URL`** to your public URL (e.g. `https://sameer-sawant.netlify.app`) in the hosting dashboard. Wrong `APP_URL` breaks canonical URLs, sitemap, and RSS links.
+
+Optional: `GITHUB_API_TOKEN` for contribution graph API limits.
+
+## Tech stack icons
+
+```bash
+pnpm icons:tech-stack
+```
+
+Downloads icons into `public/tech-stack-icons/` (needs network).
 
 ## License
 
-Licensed under the [MIT license](./LICENSE).
-
-You're free to use my code! Just make sure to <ins>remove all my personal information</ins> before publishing your website. It's awesome to see my code being useful to someone!
-
-## Contributors
-
-[![Contributors](https://contrib.rocks/image?repo=ncdai/chanhdai.com)](https://github.com/ncdai/chanhdai.com/graphs/contributors)
-
-> Made with [contrib.rocks](https://contrib.rocks)
-
-## Stats
-
-![Stats](https://repobeats.axiom.co/api/embed/583bf08fbdef57c3921d3cfda902d546df3e6ed1.svg "Repobeats analytics image")
-
-## Star History
-
-[![Star History](https://starchart.cc/ncdai/chanhdai.com.svg?variant=adaptive&line=%23d37f2c)](https://starchart.cc/ncdai/chanhdai.com)
-
-## Acknowledgments
-
-- [React](https://react.dev)
-- [Next.js](https://nextjs.org)
-- [Tailwind CSS](https://tailwindcss.com)
-- [Radix UI](https://www.radix-ui.com)
-- [Base UI](https://base-ui.com)
-- [Motion](https://motion.dev)
-- [shadcn/ui](https://ui.shadcn.com)
-- [Aceternity UI](https://ui.aceternity.com)
-- [Kibo UI](https://www.kibo-ui.com)
-- [Lucide](https://lucide.dev)
-- [Fumadocs](https://fumadocs.dev)
-- [PostHog](https://posthog.com)
-- [c15t](https://c15t.com)
-- And many other open-source libraries used in `package.json`
-
-## GitAds Sponsored
-
-[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=ncdai/chanhdai.com@github)](https://gitads.dev/v1/ad-track?source=ncdai/chanhdai.com@github)
-
-<!-- GitAds-Verify: QICCAB4PFWV9MHUGPGPN5B2I8SAXLAOK -->
+This project is [MIT licensed](./LICENSE). The codebase started from an open-source portfolio template; portfolio content and branding are personal.
