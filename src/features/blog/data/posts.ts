@@ -22,7 +22,13 @@ function readMDXFile(filePath: string) {
   return parseFrontmatter(rawContent);
 }
 
+const CONTENT_DIR = path.join(process.cwd(), "src/features/blog/content");
+
 function getMDXData(dir: string) {
+  if (!fs.existsSync(dir)) {
+    return [];
+  }
+
   const mdxFiles = getMDXFiles(dir);
 
   return mdxFiles.map<Post>((file) => {
@@ -39,7 +45,7 @@ function getMDXData(dir: string) {
 }
 
 export function getAllPosts() {
-  return getMDXData(path.join(process.cwd(), "src/features/blog/content")).sort(
+  return getMDXData(CONTENT_DIR).sort(
     (a, b) => {
       if (a.metadata.pinned && !b.metadata.pinned) return -1;
       if (!a.metadata.pinned && b.metadata.pinned) return 1;
