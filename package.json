@@ -2,7 +2,7 @@
   "name": "minimal-dev-portfolio",
   "version": "0.1.0",
   "description": "Sameer Sawant — developer portfolio (Next.js, Tailwind, shadcn/ui).",
-  "homepage": "https://sameer-sawant.netlify.app",
+  "homepage": "https://sameer-sawant-portfolio.vercel.app",
   "license": "MIT",
   "author": {
     "name": "Sameer Sawant",

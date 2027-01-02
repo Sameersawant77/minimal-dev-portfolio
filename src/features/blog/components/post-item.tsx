@@ -37,7 +37,6 @@ export function PostItem({
             height={630}
             quality={100}
             priority={shouldPreloadImage}
-            className="grayscale transition-[filter] group-hover/post:grayscale-0"
             unoptimized
           />
 

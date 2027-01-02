@@ -3,7 +3,7 @@ import type { NavItem } from "@/types/nav";
 
 export const SITE_INFO = {
   name: USER.displayName,
-  url: process.env.APP_URL || "https://sameer-sawant.netlify.app",
+  url: process.env.APP_URL || "https://sameer-sawant-portfolio.vercel.app",
   ogImage: USER.ogImage,
   description: USER.bio,
   keywords: USER.keywords,
@@ -31,7 +31,7 @@ export const SOURCE_CODE_GITHUB_URL =
   "https://github.com/Sameersawant77/minimal-dev-portfolio";
 
 export const UTM_PARAMS = {
-  utm_source: "sameer-sawant.netlify.app",
+  utm_source: "sameer-sawant-portfolio.vercel.app",
   utm_medium: "referral",
   utm_campaign: "portfolio",
 };

@@ -1,6 +1,6 @@
 import type { User } from "@/features/portfolio/types/user";
 
-export const USER = {
+export const USER: User = {
   firstName: "Sameer",
   lastName: "Sawant",
   displayName: "Sameer Sawant",
@@ -17,7 +17,6 @@ export const USER = {
   address: "Mumbai, India",
   phoneNumber: "KzkxOTA4MjQxMjU3MA==", // E.164 +919082412570, base64 encoded
   email: "c2FtZWVyc2F3YW50Nzc3MEBnbWFpbC5jb20=", // base64 encoded
-  website: "https://sameer-sawant.netlify.app",
   jobTitle: "Software Engineer",
   jobs: [
     {
@@ -52,4 +51,4 @@ export const USER = {
     "full stack developer",
   ],
   dateCreated: "2024-08-01",
-} satisfies User;
+};

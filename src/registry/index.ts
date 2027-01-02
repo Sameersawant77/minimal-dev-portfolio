@@ -6,7 +6,8 @@ import { examples } from "./registry-examples";
 import { hook } from "./registry-hook";
 import { lib } from "./registry-lib";
 
-const appUrl = process.env.APP_URL || "https://sameer-sawant.netlify.app";
+const appUrl =
+  process.env.APP_URL || "https://sameer-sawant-portfolio.vercel.app";
 
 export const registry = {
   name: "minimal-dev-portfolio",

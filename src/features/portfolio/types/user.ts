@@ -17,8 +17,8 @@ export type User = {
   phoneNumber: string;
   /** base64 encoded (https://t.io.vn/base64-string-converter) */
   email: string;
-  /** Personal/homepage URL */
-  website: string;
+  /** Personal/homepage URL; omit when the portfolio is the only public site. */
+  website?: string;
   /** Primary/current role shown on profile */
   jobTitle: string;
   /** Work history entries */

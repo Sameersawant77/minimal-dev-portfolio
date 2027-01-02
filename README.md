@@ -2,7 +2,7 @@
 
 Personal portfolio site built with Next.js. It highlights work experience, projects, tech stack, and blog links (Medium).
 
-**Live site:** [sameer-sawant.netlify.app](https://sameer-sawant.netlify.app)  
+**Live site:** [sameer-sawant-portfolio.vercel.app](https://sameer-sawant-portfolio.vercel.app)  
 **Repository:** [github.com/Sameersawant77/minimal-dev-portfolio](https://github.com/Sameersawant77/minimal-dev-portfolio)
 
 ## Stack
@@ -68,7 +68,7 @@ Encoded email and phone in `user.ts` use base64; replace with your values.
 
 Works on [Vercel](https://vercel.com), [Netlify](https://www.netlify.com), or any Node host that runs `pnpm build` / `next start`.
 
-Set **`APP_URL`** to your public URL (e.g. `https://sameer-sawant.netlify.app`) in the hosting dashboard. Wrong `APP_URL` breaks canonical URLs, sitemap, and RSS links.
+Set **`APP_URL`** to your public URL (e.g. `https://sameer-sawant-portfolio.vercel.app`) in the hosting dashboard. Wrong `APP_URL` breaks canonical URLs, sitemap, and RSS links.
 
 Optional: `GITHUB_API_TOKEN` for contribution graph API limits.
 
