@@ -4,13 +4,13 @@ import type {
 } from "@/features/blog/types/medium-article";
 
 export const MEDIUM_ARTICLES: MediumArticle[] = [
-  // {
-  //   title: "My article title",
-  //   url: "https://medium.com/@your-handle/my-article-slug",
-  //   publishedAt: "2026-01-15",
-  //   description: "Optional one-line summary shown on the blog card.",
-  //   image: "/images/blog/my-article-cover.png",
-  // },
+  {
+    title: "Production Grade Observability for Java Developers",
+    url: "https://medium.com/@sawantsameer666/8a1870190803",
+    publishedAt: "2027-01-02",
+    description: "How I learned to balance sampling cost, on-demand debugging, and the patterns enterprises actually ship.",
+    image: "/images/blog/observability.jpg"
+  }
 ];
 
 function toListItem(article: MediumArticle, index: number): BlogListItem {
