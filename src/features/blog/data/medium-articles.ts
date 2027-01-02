@@ -9,8 +9,8 @@ export const MEDIUM_ARTICLES: MediumArticle[] = [
     url: "https://medium.com/@sawantsameer666/8a1870190803",
     publishedAt: "2027-01-02",
     description: "How I learned to balance sampling cost, on-demand debugging, and the patterns enterprises actually ship.",
-    image: "/images/blog/observability.jpg"
-  }
+    image: "/images/blog/observability.jpg",
+  },
 ];
 
 function toListItem(article: MediumArticle, index: number): BlogListItem {
